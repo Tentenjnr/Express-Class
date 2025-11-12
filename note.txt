@@ -1,0 +1,34 @@
+HTTP METHODS
+GET 
+POST 
+PUT 
+DELETE 
+PATCH 
+
+
+CRUD Operation.
+C - Create 
+R - Read 
+U - Update 
+D - Delete 
+
+
+DATABASE 
+    A database is where data is stored, managed and retrived. 
+
+Types of Database 
+    - Relational Database or SQL Database: Stores data in a structured format. Rows and Columns. It uses SQL to query the database. e.g., PostgreSQL, MySQL, SQLlite etc 
+    - Non-Relational Database or No-SQL Database : Stores data in a flexible format. Documents and Collections . MongoDB, MariaDB etc 
+
+MongoDB 
+    - Compass : Local way to see your data  
+    - Atlas : Online way to see your data 
+
+MVC 
+ - Model : This is where the schema is written. i.e., the structure of your database. It is also what is used to send and query data from the database.
+ - View : What the user sees. 
+ - Controller : This is where the logic that connects what the user requests and what to send back to the user.
+
+
+
+Read on Authentication And Authorization 
